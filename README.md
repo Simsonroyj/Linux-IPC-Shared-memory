@@ -137,7 +137,8 @@ int main() {
 
 ## OUTPUT
 
-![Alt text](img/1.png)
+<img width="1654" height="791" alt="1" src="https://github.com/user-attachments/assets/4c0a20ae-8178-4330-bcc6-3b990d3535c2" />
+
 
 # RESULT:
 The program is executed successfully.
